@@ -63,7 +63,8 @@
   width: 35px;
 }
 
-.github {
+.github,
+.leetcode {
   border-radius: 20px;
   display: flex;
   flex-direction: row;
@@ -72,6 +73,7 @@
   justify-content: center;
   gap: 20px;
   padding: 20px;
+  margin: 10px;
   width: auto;
   animation: githubAnimations linear both;
   animation-timeline: view();
@@ -96,6 +98,9 @@
 @media only screen and (max-width: 1155px) {
   .github {
     width: 720px;
+    padding: 10px;
+  }
+  .leetcode {
     padding: 10px;
   }
 }
@@ -139,13 +144,17 @@
     gap: 5px;
     width: 350px;
   }
+  .leetcode {
+    padding: 5px;
+  }
 }
 
 @media only screen and (max-width: 400px) {
   .github {
     width: 300px;
   }
-  .github img {
+  .github img,
+  .leetcode img {
     width: 300px;
   }
   .extra-links-div,
